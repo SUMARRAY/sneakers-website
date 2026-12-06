@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop stylish sneakers in Freetown, Sierra Leone.">
+  <title>Freetown Kicks | Sneaker Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home"><span class="logo-mark">FK</span> Freetown<span>Kicks</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartButton">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">FRESH STYLE. LOCAL VIBES.</p>
+        <h1>Step out in<br><span>your own style.</span></h1>
+        <p class="hero-copy">Discover stylish sneakers for every day. Find your next favourite pair right here in Freetown.</p>
+        <a class="primary-button" href="#shop">Shop sneakers <span>→</span></a>
+        <p class="hero-note">Freetown, Sierra Leone</p>
+      </div>
+      <div class="hero-image" role="img" aria-label="Sneakers on display"></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Find your pair.</h2></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search sneakers..." aria-label="Search sneakers"></label>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-category="all">All sneakers</button>
+        <button class="filter" data-category="men">Men</button>
+        <button class="filter" data-category="women">Women</button>
+        <button class="filter" data-category="unisex">Unisex</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo" id="about">
+      <div><p class="eyebrow">WHY FREETOWN KICKS?</p><h2>Good sneakers.<br>Good everyday style.</h2></div>
+      <p>We make it easy to discover sneakers for school, work, weekends and everything in between. Browse the collection and contact us to confirm availability, sizing and delivery around Freetown.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">READY TO ORDER?</p><h2>Let's get you moving.</h2><p>Message us on WhatsApp to ask about sizes, stock and delivery.</p></div>
+      <a class="primary-button" id="contactWhatsApp" href="https://wa.me/23200000000" target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home"><span class="logo-mark">FK</span> Freetown<span>Kicks</span></a><p>© <span id="year"></span> Freetown Kicks · Freetown, Sierra Leone</p></footer>
+
+  <div class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header"><h2>Your cart</h2><button id="closeCart" class="close-button" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-footer"><div class="total-line"><span>Total</span><strong id="cartTotal">Le 0</strong></div><button id="checkoutButton" class="primary-button checkout-button">Order on WhatsApp →</button><p class="cart-help">Confirm product availability and delivery details when you message us.</p></div>
+  </div>
+  <div class="overlay" id="overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
